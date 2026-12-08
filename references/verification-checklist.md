@@ -110,3 +110,15 @@ handover that no artifacts were kept.
 - [ ] Every item above is checked, marked not applicable with a
   reason, or listed as unchecked. An unchecked item blocks
   handover.
+
+### 11. Check icons against the logo
+
+- [ ] Every icon traces back to the logo or the tokens: accent from
+  the logo's primary colour, stroke weight from the mark, radii
+  from the mark's geometry. No hardcoded hex inside any SVG.
+- [ ] The inventory and the rendered icons match one to one, both
+  ways — no icon defined but not rendered, none rendered but not
+  in the inventory.
+- [ ] Every icon is legible at 16px in the rendered check, with one
+  stroke weight across the set.
+- [ ] Directional icons flip in RTL; non-directional icons do not.

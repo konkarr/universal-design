@@ -18,6 +18,15 @@ Generic step:
 cp -r universal-design <your-skills-directory>/
 ```
 
+## Logo-driven icons
+
+When a logo or brand identity exists, everything derives from it:
+accent, radii, direction, and the SVG icon set — one stroke weight
+from the mark, sizes 16/20/24px, `currentColor`, directional icons
+flipped in RTL. See `references/icons-and-identity.md`. The logo
+itself is never redrawn or recoloured. With no logo, the skill says
+so and derives from the features instead.
+
 ## Companion skills — install both for full power
 
 `universal-design` works as a lone copy, but it is built to delegate to

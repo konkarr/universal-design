@@ -20,6 +20,9 @@ whose answers change what gets built:
 4. What are the constraints — stack, existing brand, time, what must
    stay as it is?
 5. What is out of scope — what must this design explicitly not do?
+6. Do you have a logo or brand identity file? Everything — colours,
+   radii, icon style — derives from it. See
+   `references/icons-and-identity.md`.
 
 Ask them together, in one message, not one at a time. If the user
 answers only some, build from those and state the rest as assumptions.

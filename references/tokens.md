@@ -130,6 +130,15 @@ subtraction gives less than 4px, the padding is too large for the
 radius — change the padding, not the rule. Never set an inner radius
 by eye.
 
+## Icons
+
+Icon values live in `references/icons-and-identity.md` and derive
+from the logo: one stroke weight from the mark, sizes 16/20/24px
+only, `currentColor` for colour, corner treatment from the mark's
+geometry. The accent token is the icon colour only where the icon
+marks the primary action or a selected state; all other icons use
+a text role from the ramp.
+
 ## Motion
 
 One easing curve for everything: `cubic-bezier(0.2, 0, 0, 1)`

@@ -25,6 +25,8 @@ moment, quiet chrome, real copy, verified by looking.
   data model, APIs, states, scale, or a design system.
 - A quick frontend built to test a backend needs improving without
   breaking its API contracts or inventing features.
+- An icon set is needed for a product, derived from its logo and
+  identity — not a generic pack.
 
 ## When not to use
 
@@ -55,7 +57,13 @@ contradictory, or the next step is unclear.
 
 ## Build
 
-1. Read the features and backend first when they exist: feature list,
+1. Read the logo and identity first when they exist, then the
+   features and backend: the logo file, its colours, its geometry
+   and its character decide the tokens, the direction and the icon
+   style. Load `references/icons-and-identity.md` when a logo or
+   identity exists, or when the work needs an icon set. When there
+   is no logo, say so in one line and derive from the features
+   instead. Then read the feature list,
    API routes, entities and fields, roles, main actions, and the data
    that matters most. Load `references/feature-to-design.md` when a
    backend, feature list or API exists and no design direction does.
@@ -105,7 +113,10 @@ or bilingual.
    moments, signature) before editing anything.
 5. Fix in passes, in this order: spacing, color, icons, copy, type,
    layout, details, visuals, motion. One pass at a time; do not
-   rework a later pass while an earlier one is unfinished.
+   rework a later pass while an earlier one is unfinished. Load
+   `references/icons-and-identity.md` when the icons pass runs, or
+   when a logo exists — icons derive from the logo, never from a
+   generic pack.
 6. Verify before handover — see Quality floor.
 
 Load `references/tokens.md` when a pass needs exact values.
@@ -190,6 +201,10 @@ Run this before every handover. Load
   mirrored layout, flipped directional icons, one digit system, and
   zero letter-spacing on Arabic. Load `references/rtl.md` when
   checking RTL.
+- Icons: one system from the logo — one stroke weight, sizes 16/20/
+  24, `currentColor` never a hardcoded hex, inventory matching the
+  rendered icons one to one, directional icons flipped in RTL and
+  non-directional ones never flipped.
 
 ## Common mistakes
 
@@ -205,6 +220,9 @@ Run this before every handover. Load
   RTL layout.
 - Coding before the mockup is tested and the Figma spec is agreed.
 - Claiming a Figma spec is a live Figma file.
+- Icons with hardcoded colours, generic shapes, or an inventory
+  that does not match what is rendered — and a logo redrawn or
+  recoloured instead of used as the source.
 
 ## Example
 
